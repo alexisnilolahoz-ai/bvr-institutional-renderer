@@ -1,0 +1,6 @@
+{
+  "name": "4. 📝 Institutional Response Renderer (Plantillas de Formato BVR)",
+  "description": "Wealth Audit Renderer Engine & Templates para Aegis",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
